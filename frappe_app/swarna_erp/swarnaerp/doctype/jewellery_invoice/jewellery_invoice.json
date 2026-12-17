@@ -1,0 +1,53 @@
+{
+  "doctype": "DocType",
+  "name": "Jewellery Invoice",
+  "module": "SwarnaERP",
+  "autoname": "hash",
+  "fields": [
+    {
+      "fieldname": "invoice_no",
+      "fieldtype": "Data",
+      "label": "Invoice #",
+      "in_list_view": 1,
+      "reqd": 1
+    },
+    {
+      "fieldname": "customer_name",
+      "fieldtype": "Data",
+      "label": "Customer",
+      "in_list_view": 1,
+      "reqd": 1
+    },
+    {
+      "fieldname": "net_gold_gm",
+      "fieldtype": "Float",
+      "label": "Gold Wt (g)",
+      "in_list_view": 1,
+      "reqd": 1
+    },
+    {
+      "fieldname": "grand_total",
+      "fieldtype": "Float",
+      "label": "Total incl. 3% GST",
+      "in_list_view": 1,
+      "reqd": 1
+    },
+    {
+      "fieldname": "status",
+      "fieldtype": "Select",
+      "label": "Status",
+      "in_list_view": 1,
+      "reqd": 1,
+      "options": "Paid\nPending"
+    }
+  ],
+  "permissions": [
+    {
+      "role": "System Manager",
+      "read": 1,
+      "write": 1,
+      "create": 1,
+      "delete": 1
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "doctype": "DocType",
+  "name": "Karigar Order",
+  "module": "SwarnaERP",
+  "autoname": "hash",
+  "fields": [
+    {
+      "fieldname": "voucher_no",
+      "fieldtype": "Data",
+      "label": "Issue #",
+      "in_list_view": 1,
+      "reqd": 1
+    },
+    {
+      "fieldname": "karigar_name",
+      "fieldtype": "Data",
+      "label": "Karigar / Artisan",
+      "in_list_view": 1,
+      "reqd": 1
+    },
+    {
+      "fieldname": "fine_gold_issued_gm",
+      "fieldtype": "Float",
+      "label": "Fine Gold Issued (g)",
+      "in_list_view": 1,
+      "reqd": 1
+    },
+    {
+      "fieldname": "due_date",
+      "fieldtype": "Date",
+      "label": "Delivery Date",
+      "in_list_view": 1,
+      "reqd": 1
+    },
+    {
+      "fieldname": "status",
+      "fieldtype": "Select",
+      "label": "Status",
+      "in_list_view": 1,
+      "reqd": 1,
+      "options": "In Progress\nCompleted\nPending"
+    }
+  ],
+  "permissions": [
+    {
+      "role": "System Manager",
+      "read": 1,
+      "write": 1,
+      "create": 1,
+      "delete": 1
+    }
+  ]
+}

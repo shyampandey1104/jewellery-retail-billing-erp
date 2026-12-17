@@ -1,0 +1,54 @@
+{
+  "doctype": "DocType",
+  "name": "Ornament",
+  "module": "SwarnaERP",
+  "autoname": "hash",
+  "fields": [
+    {
+      "fieldname": "huid_tag",
+      "fieldtype": "Data",
+      "label": "HUID / Tag #",
+      "in_list_view": 1,
+      "reqd": 1
+    },
+    {
+      "fieldname": "item_name",
+      "fieldtype": "Data",
+      "label": "Ornament Name",
+      "in_list_view": 1,
+      "reqd": 1
+    },
+    {
+      "fieldname": "purity",
+      "fieldtype": "Select",
+      "label": "Purity",
+      "in_list_view": 1,
+      "reqd": 1,
+      "options": "22K 916\n18K 750\n24K 999\nPlatinum 950"
+    },
+    {
+      "fieldname": "net_weight_gm",
+      "fieldtype": "Float",
+      "label": "Net Wt (g)",
+      "in_list_view": 1,
+      "reqd": 1
+    },
+    {
+      "fieldname": "status",
+      "fieldtype": "Select",
+      "label": "Status",
+      "in_list_view": 1,
+      "reqd": 1,
+      "options": "Active\nCompleted\nPending"
+    }
+  ],
+  "permissions": [
+    {
+      "role": "System Manager",
+      "read": 1,
+      "write": 1,
+      "create": 1,
+      "delete": 1
+    }
+  ]
+}

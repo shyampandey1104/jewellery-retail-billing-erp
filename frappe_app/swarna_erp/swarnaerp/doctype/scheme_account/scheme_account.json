@@ -1,0 +1,53 @@
+{
+  "doctype": "DocType",
+  "name": "Scheme Account",
+  "module": "SwarnaERP",
+  "autoname": "hash",
+  "fields": [
+    {
+      "fieldname": "scheme_no",
+      "fieldtype": "Data",
+      "label": "Account #",
+      "in_list_view": 1,
+      "reqd": 1
+    },
+    {
+      "fieldname": "customer_name",
+      "fieldtype": "Data",
+      "label": "Subscriber",
+      "in_list_view": 1,
+      "reqd": 1
+    },
+    {
+      "fieldname": "monthly_emi",
+      "fieldtype": "Float",
+      "label": "Monthly EMI (INR)",
+      "in_list_view": 1,
+      "reqd": 1
+    },
+    {
+      "fieldname": "paid_months",
+      "fieldtype": "Float",
+      "label": "Months Paid",
+      "in_list_view": 1,
+      "reqd": 1
+    },
+    {
+      "fieldname": "status",
+      "fieldtype": "Select",
+      "label": "Status",
+      "in_list_view": 1,
+      "reqd": 1,
+      "options": "Active\nCompleted\nOverdue"
+    }
+  ],
+  "permissions": [
+    {
+      "role": "System Manager",
+      "read": 1,
+      "write": 1,
+      "create": 1,
+      "delete": 1
+    }
+  ]
+}
